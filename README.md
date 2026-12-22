@@ -4,7 +4,7 @@ The [FPD.DEV four-channel LCD backlight driver](https://www.fpd.dev/day-nvis-pro
 
 **Engineering draft · PCBA A-P03.** The board targets a 3ATI installation and 10–32 VDC at J1 under load. Electrical and thermal validation is pending. The input range is a design target, separate from transient survival requirements.
 
-[A-P07 draft datasheet (PDF, 17 pages)](https://colabmo-my.sharepoint.com/:b:/g/personal/diggy_colabmo_net/IQDtuLPvDGdTSqkLSH8mNhUMAfh0NYDQfl-r7_czyT97gY8) · [A-P01 fillable programming worksheet (PDF, 3 pages)](https://colabmo-my.sharepoint.com/:b:/g/personal/diggy_colabmo_net/IQB50IuJsa4pRK2HouDW5GaqAdTDVy9qpg79l7x1ZDmhWjc)
+[A-P08 draft datasheet (PDF, 17 pages)](https://colabmo-my.sharepoint.com/:b:/g/personal/diggy_colabmo_net/IQAOZ0faLpUDQa3eFlj3hXyVAe1BvlO6jd2Nvsh3WfbOXi8) · [A-P01 fillable programming worksheet (PDF, 3 pages)](https://colabmo-my.sharepoint.com/:b:/g/personal/diggy_colabmo_net/IQB50IuJsa4pRK2HouDW5GaqAdTDVy9qpg79l7x1ZDmhWjc)
 
 Download a copy of the worksheet to record PWM settings, optical calibration and fault recovery for your display. The Engineering Guide linked from the datasheet requires separate access.
 
